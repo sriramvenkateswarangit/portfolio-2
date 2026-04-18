@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRIRAM portfolio </title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">My portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="voice-intro" class="voice-btn" title="Play Voice Intro">
+                    <i class="fas fa-microphone"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="typing-container">
+                <h1 class="typing-text">HI, I'M SRIRAM</h1>
+            </div>
+            <p class="hero-subtitle">ECE Engineer | AI Enthusiast | web stack Developer</p>
+            <p class="hero-description">Building intelligent systems that bridge hardware and software</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollTo('#projects')">View My Work</button>
+                <button class="btn btn-secondary" onclick="scrollTo('#contact')">Get In Touch</button>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </div>
+        <canvas id="canvas-background"></canvas>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="profile-container">
+                    <div class="profile-circle">
+                        <img id="profile-image" src="c:\Users\srira\Downloads\IMG-20240913-WA0052.jpg" alt="Profile">
+                        
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>I'm an ECE student passionate about Artificial Intelligence, Machine Learning, and IoT systems. My journey spans from embedded systems to cutting-edge AI applications.</p>
+                    <p>What makes me unique is the ability to work across both hardware and software domains - designing intelligent systems that are not just theoretically sound but practically deployable.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Internships</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">GitHub Stars</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container">
+                <!-- Technical Skills -->
+                <div class="skills-column">
+                    <h3 class="skills-subtitle">Technical Skills</h3>
+                    <div class="technical-skills">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-html5 html-icon"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-css3 css-icon"></i>
+                                <span>CSS</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                            <span class="skill-percentage">60%</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-js-square js-icon"></i>
+                                <span>Javascript</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-python python-icon"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                            <span class="skill-percentage">50%</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <i class="fab fa-react react-icon"></i>
+                                <span>react</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skills-column">
+                    <h3 class="skills-subtitle">Professional Skills</h3>
+                    <div class="professional-skills">
+                        <div class="circular-skill">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="circle-background"></circle>
+                                <circle cx="50" cy="50" r="45" class="circle-progress" style="--percentage: 90"></circle>
+                                <text x="50" y="60" class="circle-text">90%</text>
+                            </svg>
+                            <div class="skill-label">
+                                <span class="skill-name">Creativity</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="circle-background"></circle>
+                                <circle cx="50" cy="50" r="45" class="circle-progress" style="--percentage: 65"></circle>
+                                <text x="50" y="60" class="circle-text">65%</text>
+                            </svg>
+                            <div class="skill-label">
+                                <span class="skill-name">Communication</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="circle-background"></circle>
+                                <circle cx="50" cy="50" r="45" class="circle-progress" style="--percentage: 75"></circle>
+                                <text x="50" y="60" class="circle-text">75%</text>
+                            </svg>
+                            <div class="skill-label">
+                                <span class="skill-name">Problem Solving</span>
+                            </div>
+                        </div>
+                        <div class="circular-skill">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="45" class="circle-background"></circle>
+                                <circle cx="50" cy="50" r="45" class="circle-progress" style="--percentage: 85"></circle>
+                                <text x="50" y="60" class="circle-text">85%</text>
+                            </svg>
+                            <div class="skill-label">
+                                <span class="skill-name">Teamwork</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <!-- ML Projects -->
+            <h3 class="project-category"></h3>
+            <div class="projects-grid">
+                <!-- Project 1: Omnifood -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Omnifood</h4>
+                        <p>Meal subscription service designed to promote healthy eating. Personalized meal plans based on tastes and nutritional needs.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">Responsive</span>
+                            <span class="stat-badge">HTML/CSS/Javascript</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">🍽️ Premium meal subscription platform</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Chess Board Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chess"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Grandmaster's Board</h4>
+                        <p>Premium multiplayer chess web application with modern UI, real-time gameplay, and online multiplayer support.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">Multiplayer</span>
+                            <span class="stat-badge">Real-time</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">♟️ Interactive chess board with smart gameplay</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: FitTrack Pro -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>FitTrack Pro</h4>
+                        <p>Comprehensive fitness tracking application with workouts, nutrition tracking, BMI calculator, and progress monitoring dashboard.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">Dashboard</span>
+                            <span class="stat-badge">Chart.js</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">💪 Track workouts, monitor progress, achieve fitness goals</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IoT Projects -->
+            <h3 class="project-category"></h3>
+            <div class="projects-grid">
+                <!-- Project 4: GitHub Profile Fetcher -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>GitHub Profile Fetcher</h4>
+                        <p>Web application that fetches and displays GitHub user profiles, repositories, and statistics using the GitHub API.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">GitHub API</span>
+                            <span class="stat-badge">JavaScript</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">🔍 Search GitHub users, view profiles & repositories</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Weather Checker -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Weather Checker</h4>
+                        <p>Real-time weather application that fetches current conditions, forecasts, and detailed weather information for any city worldwide.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">Weather API</span>
+                            <span class="stat-badge">JavaScript</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">🌤️ Search cities, check weather instantly & forecast</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Video Editor Website -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="project-content">
+                        <h4>Video Editor Website</h4>
+                        <p>Full-featured web-based video editing platform with trimming, effects, and multi-format export capabilities.</p>
+                        <div class="project-stats">
+                            <span class="stat-badge">Video Processing</span>
+                            <span class="stat-badge">Full Stack</span>
+                        </div>
+                        <div class="project-demo">
+                            <p style="text-align: center; color: #64748b; font-size: 14px;">🎬 Edit videos, add effects, export in multiple formats</p>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com" class="link-btn"><i class="fas fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Section -->
+    <section class="chatbot-section">
+        <div class="chatbot-widget">
+            <div class="chatbot-header">
+                <h3>Ask Me Anything</h3>
+                <button id="close-chat" class="close-btn">&times;</button>
+            </div>
+            <div class="chatbot-messages" id="chatbot-messages"></div>
+            <div class="chatbot-input-box">
+                <input type="text" id="chat-input" placeholder="Ask about my projects...">
+                <button onclick="sendMessage()" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button id="chat-toggle" class="chat-toggle">
+            <i class="fas fa-comments"></i>
+        </button>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>sriramvenkateswaran925@gmail.com</p>
+                    </div>
+                   
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Tamil nadu , India</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/sriramvenkateswaran" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sriram-venkates/" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/hey_raam_10/?hl=en" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sriram. All rights reserved </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+</body>
+</html>
